@@ -1,0 +1,10 @@
+flask
+flask-cors
+tensorflow
+numpy
+pandas
+scikit-learn
+requests
+schedule
+transformers
+torch
